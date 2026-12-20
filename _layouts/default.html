@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{ page.title }}</title>
+    <meta name="description" content="{{ page.description }}" />
+    <link rel="icon" href="{{ '/icon.png' | relative_url }}" />
+    <style>
+      :root { color-scheme: light dark; --background: #fff; --text: #17283c; --muted: #53647a; --link: #17283c; --line: #cdd7e0; }
+      @media (prefers-color-scheme: dark) {
+        :root { --background: #0f1b29; --text: #fff; --muted: #a9b8c8; --link: #5eead4; --line: #3a4f66; }
+      }
+      body { margin: 0; background: var(--background); color: var(--text); font: 17px/1.6 -apple-system, system-ui, sans-serif; }
+      header, main, footer { max-width: 40rem; margin: 0 auto; padding: 1.25rem; }
+      header { display: flex; align-items: center; gap: 0.75rem; font-weight: 700; }
+      header a { color: var(--text); text-decoration: none; }
+      header img { display: block; border-radius: 9px; }
+      h1 { font-size: 1.9rem; line-height: 1.2; }
+      h2 { margin-top: 2rem; font-size: 1.15rem; }
+      a { color: var(--link); }
+      footer { border-top: 1px solid var(--line); color: var(--muted); }
+      footer a { margin-right: 1.25rem; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <a href="{{ '/' | relative_url }}"><img src="{{ '/icon.png' | relative_url }}" width="40" height="40" alt="TrueInch home" /></a>
+      <a href="{{ '/' | relative_url }}">TrueInch</a>
+    </header>
+    <main>{{ content }}</main>
+    <footer>
+      <a href="{{ '/support.html' | relative_url }}">Support</a>
+      <a href="{{ '/privacy.html' | relative_url }}">Privacy policy</a>
+    </footer>
+  </body>
+</html>
